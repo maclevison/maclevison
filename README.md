@@ -28,7 +28,7 @@ Also a multi-tenant SaaS, designed and built solo: React dashboard, Astro SSR st
 
 ## Stack
 
-**Frontend:** React, Next.js, Vue, Nuxt, Astro, TypeScript, Tailwind CSS  
+**Frontend:** React, Next.js, Vue, Nuxt, Astro, TypeScript  
 **Backend:** Node, Fastify, PostgreSQL  
 **Testing:** Vitest, Playwright  
 **AI tooling:** Claude Code, opencode, GitHub Actions
