@@ -32,7 +32,3 @@ Also a multi-tenant SaaS, designed and built solo: React dashboard, Astro SSR st
 **Backend:** Node, Fastify, PostgreSQL  
 **Testing:** Vitest, Playwright  
 **AI tooling:** Claude Code, opencode, GitHub Actions
-
-## Find me
-
-[maclevison.com](https://maclevison.com) · [LinkedIn](https://www.linkedin.com/in/maclevison/) · [X](https://x.com/maclevison)
